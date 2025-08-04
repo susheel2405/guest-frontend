@@ -1,0 +1,54 @@
+.container {
+  padding: 20px;
+  font-family: sans-serif;
+}
+
+.btn {
+  padding: 8px 12px;
+  margin: 5px;
+  background-color: #1976d2;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.btn.cancel {
+  background-color: #aaa;
+}
+
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.4);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.modal {
+  background: white;
+  padding: 20px;
+  width: 400px;
+  max-height: 90vh;
+  overflow-y: auto;
+  border-radius: 5px;
+}
+
+.guest-form {
+  margin-bottom: 10px;
+}
+
+.guest-form input {
+  display: block;
+  margin: 4px 0;
+  padding: 5px;
+  width: 100%;
+}
+
+.error {
+  color: red;
+  font-size: 12px;
+}
